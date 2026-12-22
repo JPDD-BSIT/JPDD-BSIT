@@ -23,7 +23,7 @@
 **Programming Languages**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=java,js,html,css" />
+  <img src="https://skillicons.dev/icons?i=java,js,html,css,c++,python" />
 </p>
 
 **Frameworks, Databases & Tools**
