@@ -1,6 +1,6 @@
 ![Header](https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:14532D&height=200&section=header&text=HELLO,%20WORLD!&fontSize=45&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Welcome%20to%20my%20GitHub%20profile&descAlignY=55&descSize=16)
 
-<h1 align="center">Hey there! 👋 I'm Jed Paulo Dreu</h1>
+<h1 align="center">Hey there! 👋 I'm Jed </h1>
 
 <h3 align="center">BS Information Technology Student | Aspiring Cybersecurity</h3>
 
