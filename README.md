@@ -7,7 +7,7 @@
 
 <br>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2500&pause=800&color=60A5FA&center=true&vCenter=true&width=650&lines=Hey+there!+I'm+Jed+Paulo+%F0%9F%91%8B;BS+Information+Technology+Student;Aspiring+Cybersecurity+Professional;Learning.+Building.+Improving." />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2500&pause=800&color=60A5FA&center=true&vCenter=true&width=650&lines=Hey+there!+I'm+Jed+%F0%9F%91%8B;BS+Information+Technology+Student;Aspiring+Cybersecurity+Professional;Learning.+Building.+Improving." />
 
 <br><br>
 
