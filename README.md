@@ -38,7 +38,7 @@
 |---|---|
 | 📚 TutorMatch | A platform concept connecting students with tutors. |
 | 💻 Everpeak | A web-based project prototype. |
-| 🛒 De Villa's Resort | Our relatives resort E-Website |
+| 🛒 De Villa's Resort | Our relative resort E-Website |
 
 ### 📊 GitHub Statistics
 
