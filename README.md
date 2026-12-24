@@ -165,17 +165,28 @@
 
 ---
 
-<!-- ===================== CONTRIBUTIONS ===================== -->
 
-<h2 align="center">📈 CONTRIBUTION ACTIVITY</h2>
+<!-- ===================== GITHUB ACTIVITY ===================== -->
+
+<h2 align="center">📈 MY GITHUB ACTIVITY</h2>
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=JPDD-BSIT&bg_color=0D1117&color=60A5FA&line=6366F1&point=FFFFFF&area=true&hide_border=true&custom_title=My%20Contribution%20Activity" />
+<img src="https://img.shields.io/badge/EXPLORE%20MY%20GITHUB-2563EB?style=for-the-badge&logo=github&logoColor=white" />
 
 <br><br>
 
-<img src="https://github-profile-trophy.vercel.app/?username=JPDD-BSIT&theme=algolia&no-frame=true&no-bg=true&margin-w=8&column=4" />
+<a href="https://github.com/JPDD-BSIT?tab=repositories">
+<img src="https://img.shields.io/badge/VIEW%20MY%20PROJECTS-4F46E5?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<a href="https://github.com/JPDD-BSIT?tab=overview">
+<img src="https://img.shields.io/badge/MY%20CONTRIBUTIONS-7C3AED?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<br><br>
+
+<i>Every commit is a step forward. Every project is a new lesson.</i>
 
 </div>
 
