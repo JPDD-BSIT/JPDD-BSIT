@@ -1,62 +1,53 @@
-\<!-- ===================================================== -->
-
-\<!--                    ANIMATED HEADER                    -->
-
-\<!-- ===================================================== -->
+\<!-- =============== HEADER =============== -->
 
 \<div align="center">
 
-\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:020617,30:1D4ED8,70:2563EB,100:7C3AED&height=250&section=header&text=JED%20PAULO&fontSize=65&fontColor=FFFFFF&fontAlignY=38&desc=DEVELOPER%20IN%20PROGRESS%20%7C%20CYBERSECURITY%20ENTHUSIAST&descSize=15&descAlignY=58&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&color=0:020617,30:1D4ED8,70:2563EB,100:7C3AED\&height=250\&section=header\&text=JED%20PAULO\&fontSize=65\&fontColor=FFFFFF\&fontAlignY=38\&desc=DEVELOPER%20IN%20PROGRESS%20%7C%20CYBERSECURITY%20ENTHUSIAST\&descSize=15\&descAlignY=58\&animation=fadeIn)"/>
+\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:020617,40:1D4ED8,75:3B82F6,100:9333EA&height=250&section=header&text=JED%20PAULO&fontSize=65&fontColor=FFFFFF&fontAlignY=38&desc=ASPIRING%20CYBERSECURITY%20PROFESSIONAL&descSize=17&descAlignY=58&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&color=0:020617,40:1D4ED8,75:3B82F6,100:9333EA\&height=250\&section=header\&text=JED%20PAULO\&fontSize=65\&fontColor=FFFFFF\&fontAlignY=38\&desc=ASPIRING%20CYBERSECURITY%20PROFESSIONAL\&descSize=17\&descAlignY=58\&animation=fadeIn)"/>
 
-\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2500&pause=1000&color=60A5FA&center=true&vCenter=true&width=650&lines=Hello%2C+World!+%F0%9F%91%8B;Welcome+to+my+digital+workspace.;Aspiring+Cybersecurity+Professional+%F0%9F%94%90;Building+ideas+into+reality+%F0%9F%9A%80;Learning.+Experimenting.+Improving](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=600\&size=20\&duration=2500\&pause=1000\&color=60A5FA\&center=true\&vCenter=true\&width=650\&lines=Hello%2C+World!+%F0%9F%91%8B;Welcome+to+my+digital+workspace.;Aspiring+Cybersecurity+Professional+%F0%9F%94%90;Building+ideas+into+reality+%F0%9F%9A%80;Learning.+Experimenting.+Improving)." alt="Typing animation"/>
+\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=21&duration=2000&pause=700&color=60A5FA&center=true&vCenter=true&width=650&lines=Hello%2C+World!+%F0%9F%91%8B;Welcome+to+my+digital+space.;Cybersecurity+%7C+Development+%7C+Technology;Turning+curiosity+into+creativity.;Always+learning.+Always+building](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=700\&size=21\&duration=2000\&pause=700\&color=60A5FA\&center=true\&vCenter=true\&width=650\&lines=Hello%2C+World!+%F0%9F%91%8B;Welcome+to+my+digital+space.;Cybersecurity+%7C+Development+%7C+Technology;Turning+curiosity+into+creativity.;Always+learning.+Always+building)." />
 
 \<br>
 
-\<img src="[https://img.shields.io/badge/BSIT-Student-2563EB?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/BSIT-Student-2563EB?style=for-the-badge\&logo=github\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/Focus-Cybersecurity-7C3AED?style=for-the-badge&logo=hackthebox&logoColor=white](https://img.shields.io/badge/Focus-Cybersecurity-7C3AED?style=for-the-badge\&logo=hackthebox\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/Status-Always%20Learning-0891B2?style=for-the-badge&logo=bookstack&logoColor=white](https://img.shields.io/badge/Status-Always%20Learning-0891B2?style=for-the-badge\&logo=bookstack\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/IT%20STUDENT-2563EB?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/IT%20STUDENT-2563EB?style=for-the-badge\&logo=github\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/CYBERSECURITY-7C3AED?style=for-the-badge&logo=hackthebox&logoColor=white](https://img.shields.io/badge/CYBERSECURITY-7C3AED?style=for-the-badge\&logo=hackthebox\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/LEARNING-0891B2?style=for-the-badge&logo=bookstack&logoColor=white](https://img.shields.io/badge/LEARNING-0891B2?style=for-the-badge\&logo=bookstack\&logoColor=white)"/>
 
 \<br>\<br>
 
-\<a href="[https://github.com/JPDD-BSIT](https://github.com/JPDD-BSIT)">
-\<img src="[https://komarev.com/ghpvc/?username=JPDD-BSIT&label=PROFILE+VIEWS&color=2563EB&style=for-the-badge](https://komarev.com/ghpvc/?username=JPDD-BSIT\&label=PROFILE+VIEWS\&color=2563EB\&style=for-the-badge)" alt="Profile views"/>
-\</a>
+\<img src="[https://komarev.com/ghpvc/?username=JPDD-BSIT&style=for-the-badge&color=2563EB&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=JPDD-BSIT\&style=for-the-badge\&color=2563EB\&label=PROFILE+VIEWS)"/>
 
 \</div>
 
 ---
 
-\<!-- ===================================================== -->
+\<!-- =============== ABOUT ME =============== -->
 
-\<!--                       ABOUT ME                        -->
+\<div align="center">
 
-\<!-- ===================================================== -->
+## ✦ ABOUT ME ✦
 
-\<h2 align="center">🌌 ABOUT ME\</h2>
+\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=2500&pause=1200&color=818CF8&center=true&vCenter=true&width=500&lines=Hi%2C+I](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=16\&duration=2500\&pause=1200\&color=818CF8\&center=true\&vCenter=true\&width=500\&lines=Hi%2C+I)'m+Jed+Paulo!;An+IT+student+with+a+curious+mind.;Exploring+the+world+of+technology." />
+
+\</div>
 
 \<table>
 \<tr>
-\<td width="60%" valign="middle">
+\<td width="65%" valign="middle">
 
-### Hey there! I'm Jed Paulo 👋
+I'm a **BS Information Technology student** passionate about exploring technology, developing solutions, and understanding the digital world.
 
-I'm an Information Technology student passionate about exploring technology, developing solutions, and understanding how things work behind the screen.
-
-Currently exploring the fields of **Cybersecurity** and **Software Development**, while building projects and continuously improving my skills.
-
-- 🎓 BS Information Technology Student
+- 🎓 Information Technology Student
 - 🔐 Aspiring Cybersecurity Professional
 - 💻 Interested in Software Development
-- 🌱 Learning new technologies and programming concepts
-- 🚀 Building real-world inspired projects
-- 🎯 Working towards becoming a skilled IT professional
+- 🌱 Constantly learning new technologies
+- 🚀 Building and experimenting with projects
 
-**My philosophy:** You don't have to know everything. You just have to keep learning.
+**One step at a time. One project at a time.**
 
 \</td>
-\<td width="40%" align="center" valign="middle">
+\<td width="35%" align="center">
 
-\<img width="100%" src="[https://media.giphy.com/media/3oKIPnAiaMCws8nOsE/giphy.gif](https://media.giphy.com/media/3oKIPnAiaMCws8nOsE/giphy.gif)" alt="Animated coding"/>
+\<img src="[https://media.giphy.com/media/L1R1tvI9svkIWwpVYr/giphy.gif](https://media.giphy.com/media/L1R1tvI9svkIWwpVYr/giphy.gif)" width="100%"/>
 
 \</td>
 \</tr>
@@ -64,73 +55,51 @@ Currently exploring the fields of **Cybersecurity** and **Software Development**
 
 ---
 
-\<!-- ===================================================== -->
-
-\<!--                     TECH STACK                        -->
-
-\<!-- ===================================================== -->
-
-\<h2 align="center">⚡ TECH STACK & TECHNOLOGIES\</h2>
+\<!-- =============== TECHNOLOGIES =============== -->
 
 \<div align="center">
 
-### 💻 Programming Languages
+## ⚡ TECH ARSENAL
 
-\<img src="[https://skillicons.dev/icons?i=java,js,python,c,html,css&theme=dark](https://skillicons.dev/icons?i=java,js,python,c,html,css\&theme=dark)" />
+\<img src="[https://skillicons.dev/icons?i=java,python,js,c,html,css,angular,flutter,mysql,firebase,git,github,vscode&theme=dark&perline=7](https://skillicons.dev/icons?i=java,python,js,c,html,css,angular,flutter,mysql,firebase,git,github,vscode\&theme=dark\&perline=7)"/>
 
-### 🧩 Frameworks & Development
+\<br>\<br>
 
-\<img src="[https://skillicons.dev/icons?i=angular,flutter&theme=dark](https://skillicons.dev/icons?i=angular,flutter\&theme=dark)" />
-
-### 🗄️ Database & Backend
-
-\<img src="[https://skillicons.dev/icons?i=mysql,firebase&theme=dark](https://skillicons.dev/icons?i=mysql,firebase\&theme=dark)" />
-
-### 🔧 Tools & Platforms
-
-\<img src="[https://skillicons.dev/icons?i=git,github,vscode&theme=dark](https://skillicons.dev/icons?i=git,github,vscode\&theme=dark)" />
+\<img src="[https://img.shields.io/badge/PROGRAMMING-2563EB?style=flat-square](https://img.shields.io/badge/PROGRAMMING-2563EB?style=flat-square)"/>
+\<img src="[https://img.shields.io/badge/WEB%20DEVELOPMENT-4F46E5?style=flat-square](https://img.shields.io/badge/WEB%20DEVELOPMENT-4F46E5?style=flat-square)"/>
+\<img src="[https://img.shields.io/badge/DATABASES-7C3AED?style=flat-square](https://img.shields.io/badge/DATABASES-7C3AED?style=flat-square)"/>
+\<img src="[https://img.shields.io/badge/TOOLS-0891B2?style=flat-square](https://img.shields.io/badge/TOOLS-0891B2?style=flat-square)"/>
 
 \</div>
 
 ---
 
-\<!-- ===================================================== -->
-
-\<!--                     WHAT I DO                         -->
-
-\<!-- ===================================================== -->
-
-\<h2 align="center">🎯 AREAS OF INTEREST\</h2>
+\<!-- =============== INTERESTS =============== -->
 
 \<div align="center">
+
+## ◈ WHAT I'M INTO ◈
 
 \<table>
 \<tr>
 \<td align="center" width="33%">
 
-\<img src="[https://img.icons8.com/fluency/96/security-checked.png](https://img.icons8.com/fluency/96/security-checked.png)" width="65"/>
+\<img src="[https://img.icons8.com/fluency/96/cyber-security.png](https://img.icons8.com/fluency/96/cyber-security.png)" width="70"/>
 
-### 🔐 Cybersecurity
+**CYBERSECURITY**
 
-Exploring digital security, system protection, and cybersecurity concepts.
+\</td> \<td align="center" width="33%">
 
-\</td>
-\<td align="center" width="33%">
+\<img src="[https://img.icons8.com/fluency/96/source-code.png](https://img.icons8.com/fluency/96/source-code.png)" width="70"/>
 
-\<img src="[https://img.icons8.com/fluency/96/source-code.png](https://img.icons8.com/fluency/96/source-code.png)" width="65"/>
-
-### 💻 Development
-
-Creating applications, websites, and solutions through programming.
+**DEVELOPMENT**
 
 \</td>
 \<td align="center" width="33%">
 
-\<img src="[https://img.icons8.com/fluency/96/artificial-intelligence.png](https://img.icons8.com/fluency/96/artificial-intelligence.png)" width="65"/>
+\<img src="[https://img.icons8.com/fluency/96/artificial-intelligence.png](https://img.icons8.com/fluency/96/artificial-intelligence.png)" width="70"/>
 
-### 🚀 Technology
-
-Discovering new technologies and understanding how they shape the future.
+**TECHNOLOGY**
 
 \</td>
 \</tr>
@@ -140,117 +109,43 @@ Discovering new technologies and understanding how they shape the future.
 
 ---
 
-\<!-- ===================================================== -->
-
-\<!--                    PROJECT SHOWCASE                    -->
-
-\<!-- ===================================================== -->
-
-\<h2 align="center">🚀 FEATURED PROJECTS\</h2>
-
-\<p align="center">
-A collection of projects I've worked on, developed, or contributed to.
-\</p>
-
-\<table>
-\<tr>
-\<td width="50%" valign="top">
+\<!-- =============== PROJECTS =============== -->
 
 \<div align="center">
 
-\<img src="[https://img.icons8.com/fluency/96/graduation-cap.png](https://img.icons8.com/fluency/96/graduation-cap.png)" width="65"/>
+## 🚀 MY PROJECTS
 
-### 📚 TutorMatch
+\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=2500&pause=1000&color=60A5FA&center=true&vCenter=true&width=450&lines=A+little+collection+of+my+work.;Ideas+turned+into+projects](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&size=15\&duration=2500\&pause=1000\&color=60A5FA\&center=true\&vCenter=true\&width=450\&lines=A+little+collection+of+my+work.;Ideas+turned+into+projects)." />
 
-**Student–Tutor Matching Platform**
+\<br>
 
-\</div>
+\<a href="[https://github.com/JPDD-BSIT](https://github.com/JPDD-BSIT)">
+\<img src="[https://img.shields.io/badge/📚\_TutorMatch-2563EB?style=for-the-badge](https://img.shields.io/badge/📚_TutorMatch-2563EB?style=for-the-badge)"/>
+\</a>
 
-A platform concept that helps students discover, compare, and connect with tutors based on their learning needs, preferences, and budget.
+\<a href="[https://github.com/JPDD-BSIT](https://github.com/JPDD-BSIT)">
+\<img src="[https://img.shields.io/badge/💻\_Everpeak-4F46E5?style=for-the-badge](https://img.shields.io/badge/💻_Everpeak-4F46E5?style=for-the-badge)"/>
+\</a>
 
-**Highlights**
+\<a href="[https://github.com/JPDD-BSIT](https://github.com/JPDD-BSIT)">
+\<img src="[https://img.shields.io/badge/🏨\_De_Villa](https://img.shields.io/badge/🏨_De_Villa)'s_Resort-7C3AED?style=for-the-badge"/>
+\</a>
 
-- Tutor profiles
-- Search and comparison
-- Student and tutor dashboards
-- Booking and messaging concepts
-
-\<div align="center">
-
-\<img src="[https://img.shields.io/badge/Project-Web%20Application-2563EB?style=flat-square](https://img.shields.io/badge/Project-Web%20Application-2563EB?style=flat-square)"/>
-
-\</div>
-
-\</td> \<td width="50%" valign="top">
-
-\<div align="center">
-
-\<img src="[https://img.icons8.com/fluency/96/code.png](https://img.icons8.com/fluency/96/code.png)" width="65"/>
-
-### 💻 Everpeak
-
-**Web Application Prototype**
+\<br>\<br>
 
 \</div>
-
-A web-based prototype focused on building an interactive and user-friendly digital experience.
-
-**Highlights**
-
-- User interface development
-- Web application features
-- Prototype development
-- User experience considerations
-
-\<div align="center">
-
-\<img src="[https://img.shields.io/badge/Project-Web%20Development-7C3AED?style=flat-square](https://img.shields.io/badge/Project-Web%20Development-7C3AED?style=flat-square)"/>
-
-\</div>
-
-\</td>
-\</tr>
-
-\<tr>
-\<td colspan="2" valign="top">
-
-\<div align="center">
-
-\<img src="[https://img.icons8.com/fluency/96/hotel.png](https://img.icons8.com/fluency/96/hotel.png)" width="65"/>
-
-### 🏨 De Villa's Resort
-
-**Resort Information Website**
-
-\</div>
-
-An e-website project for our relatives' resort, designed to present resort information and services through a convenient online platform.
-
-\<div align="center">
-
-\<img src="[https://img.shields.io/badge/Project-Website%20Development-0891B2?style=flat-square](https://img.shields.io/badge/Project-Website%20Development-0891B2?style=flat-square)"/>
-
-\</div>
-
-\</td>
-\</tr>
-\</table>
 
 ---
 
-\<!-- ===================================================== -->
-
-\<!--                    GITHUB ANALYTICS                    -->
-
-\<!-- ===================================================== -->
-
-\<h2 align="center">📊 GITHUB ANALYTICS\</h2>
+\<!-- =============== GITHUB STATS =============== -->
 
 \<div align="center">
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=JPDD-BSIT&show_icons=true&count_private=true&include_all_commits=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=60A5FA&icon_color=818CF8&text_color=C9D1D9](https://github-readme-stats.vercel.app/api?username=JPDD-BSIT\&show_icons=true\&count_private=true\&include_all_commits=true\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=60A5FA\&icon_color=818CF8\&text_color=C9D1D9)"/>
+## 📊 GITHUB DASHBOARD
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=JPDD-BSIT&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=60A5FA&text_color=C9D1D9](https://github-readme-stats.vercel.app/api/top-langs/?username=JPDD-BSIT\&layout=compact\&langs_count=8\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=60A5FA\&text_color=C9D1D9)"/>
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=JPDD-BSIT&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=60A5FA&icon_color=818CF8&text_color=C9D1D9](https://github-readme-stats.vercel.app/api?username=JPDD-BSIT\&show_icons=true\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=60A5FA\&icon_color=818CF8\&text_color=C9D1D9)"/>
+
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=JPDD-BSIT&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=60A5FA&text_color=C9D1D9](https://github-readme-stats.vercel.app/api/top-langs/?username=JPDD-BSIT\&layout=compact\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=60A5FA\&text_color=C9D1D9)"/>
 
 \<br>\<br>
 
@@ -260,79 +155,59 @@ An e-website project for our relatives' resort, designed to present resort infor
 
 ---
 
-\<!-- ===================================================== -->
-
-\<!--                  CONTRIBUTION GRAPH                    -->
-
-\<!-- ===================================================== -->
-
-\<h2 align="center">📈 CONTRIBUTION ACTIVITY\</h2>
+\<!-- =============== CONTRIBUTIONS =============== -->
 
 \<div align="center">
 
-\<img width="100%" src="[https://github-readme-activity-graph.vercel.app/graph?username=JPDD-BSIT&bg_color=0D1117&color=60A5FA&line=6366F1&point=FFFFFF&area=true&hide_border=true&custom_title=My%20GitHub%20Contribution%20Graph](https://github-readme-activity-graph.vercel.app/graph?username=JPDD-BSIT\&bg_color=0D1117\&color=60A5FA\&line=6366F1\&point=FFFFFF\&area=true\&hide_border=true\&custom_title=My%20GitHub%20Contribution%20Graph)"/>
+## 📈 CONTRIBUTION GRAPH
+
+\<img width="100%" src="[https://github-readme-activity-graph.vercel.app/graph?username=JPDD-BSIT&bg_color=0D1117&color=60A5FA&line=6366F1&point=FFFFFF&area=true&hide_border=true&custom_title=My%20Contribution%20Activity](https://github-readme-activity-graph.vercel.app/graph?username=JPDD-BSIT\&bg_color=0D1117\&color=60A5FA\&line=6366F1\&point=FFFFFF\&area=true\&hide_border=true\&custom_title=My%20Contribution%20Activity)"/>
+
+\<br>
+
+\<img src="[https://github-profile-trophy.vercel.app/?username=JPDD-BSIT&theme=algolia&no-frame=true&no-bg=true&margin-w=8&column=4](https://github-profile-trophy.vercel.app/?username=JPDD-BSIT\&theme=algolia\&no-frame=true\&no-bg=true\&margin-w=8\&column=4)"/>
 
 \</div>
 
 ---
 
-\<!-- ===================================================== -->
-
-\<!--                    CURRENT JOURNEY                     -->
-
-\<!-- ===================================================== -->
-
-\<h2 align="center">🌱 MY LEARNING JOURNEY\</h2>
+\<!-- =============== CURRENTLY LEARNING =============== -->
 
 \<div align="center">
 
-|     Current Focus    | Goal                                         |
-| :------------------: | :------------------------------------------- |
-|    💻 Programming    | Improve problem-solving and coding skills    |
-|   🔐 Cybersecurity   | Explore security concepts and practices      |
-|  🌐 Web Development  | Build functional and responsive applications |
-| 🚀 Personal Projects | Gain experience through hands-on development |
+## 🌱 CURRENTLY ON MY JOURNEY
+
+\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=2500&pause=1000&color=818CF8&center=true&vCenter=true&width=550&lines=Improving+my+programming+skills.;Exploring+Cybersecurity.;Building+better+web+applications.;Learning+something+new+every+day](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&size=16\&duration=2500\&pause=1000\&color=818CF8\&center=true\&vCenter=true\&width=550\&lines=Improving+my+programming+skills.;Exploring+Cybersecurity.;Building+better+web+applications.;Learning+something+new+every+day)."/>
 
 \<br>
 
 \<img src="[https://img.shields.io/badge/LEARN-2563EB?style=for-the-badge](https://img.shields.io/badge/LEARN-2563EB?style=for-the-badge)"/>
-\<img src="[https://img.shields.io/badge/BUILD-4F46E5?style=for-the-badge](https://img.shields.io/badge/BUILD-4F46E5?style=for-the-badge)"/>
-\<img src="[https://img.shields.io/badge/IMPROVE-7C3AED?style=for-the-badge](https://img.shields.io/badge/IMPROVE-7C3AED?style=for-the-badge)"/>
+\<img src="[https://img.shields.io/badge/CREATE-4F46E5?style=for-the-badge](https://img.shields.io/badge/CREATE-4F46E5?style=for-the-badge)"/>
+\<img src="[https://img.shields.io/badge/GROW-7C3AED?style=for-the-badge](https://img.shields.io/badge/GROW-7C3AED?style=for-the-badge)"/>
 
 \</div>
 
 ---
 
-\<!-- ===================================================== -->
-
-\<!--                     CONNECT WITH ME                    -->
-
-\<!-- ===================================================== -->
-
-\<h2 align="center">🌐 LET'S CONNECT!\</h2>
+\<!-- =============== CONNECT =============== -->
 
 \<div align="center">
 
-\<a href="[https://github.com/JPDD-BSIT](https://github.com/JPDD-BSIT)"> \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a>
+## 🌐 FIND ME AROUND THE WEB
 
-\<!-- Add your other social links when ready -->
+\<a href="[https://github.com/JPDD-BSIT](https://github.com/JPDD-BSIT)">
+\<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
+\</a>
 
 \<br>\<br>
 
-\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3000&pause=1000&color=60A5FA&center=true&vCenter=true&width=500&lines=Thanks+for+visiting+my+profile!;See+you+in+my+next+project.+%F0%9F%9A%80](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&size=16\&duration=3000\&pause=1000\&color=60A5FA\&center=true\&vCenter=true\&width=500\&lines=Thanks+for+visiting+my+profile!;See+you+in+my+next+project.+%F0%9F%9A%80)" alt="Thank you animation"/>
+\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3000&pause=1000&color=60A5FA&center=true&vCenter=true&width=500&lines=Thanks+for+stopping+by!;See+you+in+my+next+commit.+%F0%9F%92%99](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&size=16\&duration=3000\&pause=1000\&color=60A5FA\&center=true\&vCenter=true\&width=500\&lines=Thanks+for+stopping+by!;See+you+in+my+next+commit.+%F0%9F%92%99)"/>
 
-\<br>
-
-### 💙 "Still learning. Still building. Always improving."
-
-⭐ Feel free to explore my repositories!
+### 💙 Still learning. Still building. Always improving.
 
 \</div>
 
-\<!-- ===================================================== -->
+\<!-- =============== FOOTER =============== -->
 
-\<!--                       FOOTER                          -->
+\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:9333EA,40:3B82F6,100:020617&height=160&section=footer&animation=twinkling](https://capsule-render.vercel.app/api?type=waving\&color=0:9333EA,40:3B82F6,100:020617\&height=160\&section=footer\&animation=twinkling)"/>
 
-\<!-- ===================================================== -->
-
-\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:2563EB,100:020617&height=150&section=footer&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&color=0:7C3AED,50:2563EB,100:020617\&height=150\&section=footer\&animation=fadeIn)"/>
