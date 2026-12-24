@@ -41,8 +41,6 @@
 
 <br>
 
-**"Every expert was once a beginner."**
-
 </td>
 <td width="35%" align="center">
 
