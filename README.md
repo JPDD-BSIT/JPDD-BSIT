@@ -37,7 +37,7 @@
 - 💻 Interested in Software Development and Cybersecurity.
 - 🔐 Aspiring to explore the world of Cybersecurity.
 - 🌱 Continuously learning and improving my technical skills.
-- 🚀 Building projects through hands-on experience.
+- 🚀 Building projects through hands-on experience. DWADASDAWDSADWSAWDSASDASDWASDWSDSDWASDWASDWA
 
 <br>
 
